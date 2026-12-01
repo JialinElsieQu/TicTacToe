@@ -1,7 +1,5 @@
 const gameboard = document.querySelector("gameboard")
 const infoDisplay = document.querySelector("#info")
-const startCells = [
-  "", "", "",
-  "", "", "",
-  "", "", "",
-]
+const startCells = ["", "", "", "", "", "", "", "", "",]
+
+infoDisplay.textContent = "Circle goes first"
